@@ -1,0 +1,309 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://3000-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/
+Subject: Speed Racer Pro - High Performance Car Racing Game
+Date: Sat, 13 Sep 2025 16:29:31 +0500
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--KdnBDxhQVXHkEzwxquU61dft2Eyw9nuasZ7IrkGbRH----"
+
+
+------MultipartBoundary--KdnBDxhQVXHkEzwxquU61dft2Eyw9nuasZ7IrkGbRH----
+Content-Type: text/html
+Content-ID: <frame-E607E85EBCD90CFCCDE45949B5799F31@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://3000-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-5fa8dd6c-211d-4508-9a84-d812aabe5479@mhtml.blink" />
+       =20
+        <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-sc=
+ale=3D1.0">
+        <title>Speed Racer Pro - High Performance Car Racing Game</title>
+        <meta name=3D"description" content=3D"Fast-loading high-performance=
+ car racing game with multiple stages and realistic physics">
+        <meta name=3D"keywords" content=3D"car racing, game, fast loading, =
+high graphics, mobile game">
+       =20
+        <!-- PWA Meta Tags -->
+        <meta name=3D"theme-color" content=3D"#000000">
+        <meta name=3D"apple-mobile-web-app-capable" content=3D"yes">
+        <meta name=3D"apple-mobile-web-app-status-bar-style" content=3D"bla=
+ck-translucent">
+        <meta name=3D"apple-mobile-web-app-title" content=3D"Speed Racer Pr=
+o">
+       =20
+        <!-- Icons for PWA -->
+        <link rel=3D"icon" type=3D"image/png" sizes=3D"32x32" href=3D"https=
+://3000-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/static/favicon-32x32.png">
+        <link rel=3D"icon" type=3D"image/png" sizes=3D"16x16" href=3D"https=
+://3000-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/static/favicon-16x16.png">
+        <link rel=3D"apple-touch-icon" sizes=3D"180x180" href=3D"https://30=
+00-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/static/apple-touch-icon.png">
+        <link rel=3D"manifest" href=3D"https://3000-ic0uoo3p7481mta9cr27y-6=
+532622b.e2b.dev/static/manifest.json">
+       =20
+        <!-- Preload critical resources for fast loading -->
+        <link rel=3D"preload" href=3D"https://3000-ic0uoo3p7481mta9cr27y-65=
+32622b.e2b.dev/static/game.js" as=3D"script">
+        <link rel=3D"preload" href=3D"https://3000-ic0uoo3p7481mta9cr27y-65=
+32622b.e2b.dev/static/game.css" as=3D"style">
+        <link rel=3D"stylesheet" href=3D"https://3000-ic0uoo3p7481mta9cr27y=
+-6532622b.e2b.dev/static/game.css">
+       =20
+       =20
+    </head>
+    <body>
+        <!-- Loading Screen -->
+        <div id=3D"loading" style=3D"display: none;">
+            <div class=3D"loading-spinner"></div>
+            <div class=3D"loading-text">Loading Speed Racer Pro...</div>
+        </div>
+       =20
+        <!-- Game Container -->
+        <div id=3D"gameContainer" style=3D"display: flex;">
+            <!-- Game Canvas -->
+            <canvas id=3D"gameCanvas" width=3D"1200" height=3D"800" style=
+=3D"width: 0px; height: 0px;"></canvas>
+           =20
+            <!-- Game UI -->
+            <div id=3D"gameUI">
+                <div class=3D"ui-panel">
+                    <div id=3D"speedometer">Speed: <span id=3D"speed">0</sp=
+an> km/h</div>
+                </div>
+                <div class=3D"ui-panel">
+                    <div id=3D"stage">Stage: <span id=3D"currentStage">City=
+ Streets</span></div>
+                </div>
+                <div class=3D"ui-panel">
+                    <div id=3D"score">Score: <span id=3D"currentScore">150<=
+/span></div>
+                </div>
+            </div>
+           =20
+            <!-- Touch Controls for Mobile -->
+            <div id=3D"controls">
+                <div style=3D"display: flex; flex-direction: column; align-=
+items: center;">
+                    <button class=3D"control-btn" id=3D"accelerateBtn">=E2=
+=86=91</button>
+                    <div style=3D"display: flex;">
+                        <button class=3D"control-btn" id=3D"leftBtn">=E2=86=
+=90</button>
+                        <button class=3D"control-btn" id=3D"rightBtn">=E2=
+=86=92</button>
+                    </div>
+                    <button class=3D"control-btn" id=3D"brakeBtn">=E2=86=93=
+</button>
+                </div>
+            </div>
+        </div>
+       =20
+        <!-- Game Engine -->
+       =20
+       =20
+        <!-- PWA Service Worker Registration -->
+       =20
+   =20
+   =20
+  </body></html>
+------MultipartBoundary--KdnBDxhQVXHkEzwxquU61dft2Eyw9nuasZ7IrkGbRH----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://3000-ic0uoo3p7481mta9cr27y-6532622b.e2b.dev/static/game.css
+
+@charset "utf-8";
+
+.stage-selector { position: fixed; top: 0px; left: 0px; width: 100%; height=
+: 100%; background: rgba(0, 0, 0, 0.9); display: none; align-items: center;=
+ justify-content: center; z-index: 200; }
+
+.stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax=
+(200px, 1fr)); gap: 20px; max-width: 800px; padding: 20px; }
+
+.stage-card { background: linear-gradient(135deg, rgb(26, 26, 26), rgb(42, =
+42, 42)); border: 2px solid rgb(51, 51, 51); border-radius: 12px; padding: =
+20px; text-align: center; cursor: pointer; transition: 0.3s; color: white; =
+}
+
+.stage-card:hover { border-color: rgb(0, 255, 255); transform: translateY(-=
+5px); box-shadow: rgba(0, 255, 255, 0.2) 0px 10px 20px; }
+
+.stage-card.selected { border-color: rgb(0, 255, 0); background: linear-gra=
+dient(135deg, rgb(26, 42, 26), rgb(42, 58, 42)); }
+
+.stage-title { font-size: 18px; font-weight: bold; margin-bottom: 10px; }
+
+.stage-description { font-size: 14px; color: rgb(204, 204, 204); margin-bot=
+tom: 15px; }
+
+.stage-preview { width: 100%; height: 80px; border-radius: 8px; margin-bott=
+om: 10px; position: relative; overflow: hidden; }
+
+.stage-preview.city { background: linear-gradient(rgb(42, 42, 58), rgb(64, =
+64, 64)); }
+
+.stage-preview.highway { background: linear-gradient(rgb(26, 42, 26), rgb(6=
+4, 64, 64)); }
+
+.stage-preview.mountain { background: linear-gradient(rgb(42, 58, 42), rgb(=
+80, 80, 80)); }
+
+.stage-preview.desert { background: linear-gradient(rgb(74, 58, 42), rgb(96=
+, 96, 80)); }
+
+.stage-preview.night { background: linear-gradient(rgb(10, 10, 26), rgb(48,=
+ 48, 48)); }
+
+.car-selector { margin-top: 20px; }
+
+.car-options { display: flex; gap: 10px; justify-content: center; flex-wrap=
+: wrap; }
+
+.car-option { width: 50px; height: 30px; border-radius: 4px; border: 2px so=
+lid rgb(51, 51, 51); cursor: pointer; transition: 0.2s; }
+
+.car-option:hover { border-color: rgb(0, 255, 255); }
+
+.car-option.selected { border-color: rgb(0, 255, 0); transform: scale(1.1);=
+ }
+
+.car-red { background: rgb(255, 68, 68); }
+
+.car-blue { background: rgb(68, 68, 255); }
+
+.car-green { background: rgb(68, 255, 68); }
+
+.car-yellow { background: rgb(255, 255, 68); }
+
+.car-orange { background: rgb(255, 136, 68); }
+
+.car-purple { background: rgb(136, 68, 255); }
+
+.game-over { position: fixed; top: 0px; left: 0px; width: 100%; height: 100=
+%; background: rgba(0, 0, 0, 0.9); display: none; align-items: center; just=
+ify-content: center; z-index: 300; }
+
+.game-over-content { background: linear-gradient(135deg, rgb(26, 26, 26), r=
+gb(42, 42, 42)); border: 2px solid rgb(255, 68, 68); border-radius: 12px; p=
+adding: 40px; text-align: center; color: white; max-width: 400px; }
+
+.game-over h2 { color: rgb(255, 68, 68); font-size: 28px; margin-bottom: 20=
+px; }
+
+.final-score { font-size: 24px; color: rgb(0, 255, 255); margin: 20px 0px; =
+}
+
+.restart-btn { background: linear-gradient(135deg, rgb(0, 255, 255), rgb(0,=
+ 136, 255)); border: none; border-radius: 8px; color: white; font-size: 18p=
+x; font-weight: bold; padding: 15px 30px; cursor: pointer; transition: 0.3s=
+; margin: 10px; }
+
+.restart-btn:hover { transform: translateY(-2px); box-shadow: rgba(0, 255, =
+255, 0.3) 0px 5px 15px; }
+
+.game-container { will-change: transform; contain: layout style paint; }
+
+#gameCanvas { will-change: transform; contain: strict; }
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  #gameCanvas { image-rendering: -webkit-optimize-contrast; }
+}
+
+@media (max-width: 768px) {
+  .stage-grid { grid-template-columns: 1fr; padding: 10px; }
+  .stage-card { padding: 15px; }
+  .game-over-content { margin: 20px; padding: 30px 20px; }
+  .final-score { font-size: 20px; }
+  .restart-btn { font-size: 16px; padding: 12px 24px; }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  #gameUI { font-size: 12px; }
+  .ui-panel { padding: 5px 10px; }
+  #controls { bottom: 5px; right: 5px; }
+  .control-btn { width: 40px; height: 40px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !=
+important; transition-duration: 0.01ms !important; }
+  .loading-spinner { animation: auto ease 0s 1 normal none running none !im=
+portant; }
+}
+
+.control-btn:focus, .stage-card:focus, .restart-btn:focus { outline: rgb(0,=
+ 255, 255) solid 2px; outline-offset: 2px; }
+
+@media (prefers-color-scheme: dark) {
+}
+
+@media print {
+  .stage-selector, .game-over, #gameContainer { display: none !important; }
+  body::after { content: "Speed Racer Pro - Visit the website to play!"; di=
+splay: block; text-align: center; font-size: 18px; padding: 50px; }
+}
+------MultipartBoundary--KdnBDxhQVXHkEzwxquU61dft2Eyw9nuasZ7IrkGbRH----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-5fa8dd6c-211d-4508-9a84-d812aabe5479@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, =
+sans-serif; background: linear-gradient(135deg, rgb(12, 12, 12) 0%, rgb(26,=
+ 26, 26) 50%, rgb(0, 0, 0) 100%); color: white; overflow: hidden; touch-act=
+ion: none; user-select: none; }
+
+#gameContainer { position: relative; width: 100vw; height: 100vh; display: =
+flex; align-items: center; justify-content: center; }
+
+#gameCanvas { border: 2px solid rgb(51, 51, 51); border-radius: 8px; box-sh=
+adow: rgba(0, 255, 255, 0.3) 0px 0px 30px; background: rgb(0, 0, 0); image-=
+rendering: pixelated; }
+
+#gameUI { position: absolute; top: 20px; left: 20px; z-index: 100; display:=
+ flex; flex-direction: column; gap: 10px; }
+
+.ui-panel { background: rgba(0, 0, 0, 0.8); padding: 10px 15px; border-radi=
+us: 8px; border: 1px solid rgb(51, 51, 51); backdrop-filter: blur(10px); }
+
+#controls { position: absolute; bottom: 20px; right: 20px; z-index: 100; }
+
+.control-btn { width: 60px; height: 60px; background: rgba(0, 255, 255, 0.2=
+); border: 2px solid rgb(0, 255, 255); border-radius: 50%; color: white; fo=
+nt-size: 18px; font-weight: bold; cursor: pointer; user-select: none; displ=
+ay: flex; align-items: center; justify-content: center; margin: 5px; transi=
+tion: 0.1s; }
+
+.control-btn:active { background: rgba(0, 255, 255, 0.5); transform: scale(=
+0.95); }
+
+#loading { position: fixed; top: 0px; left: 0px; width: 100%; height: 100%;=
+ background: rgb(0, 0, 0); display: flex; flex-direction: column; align-ite=
+ms: center; justify-content: center; z-index: 1000; }
+
+.loading-spinner { width: 50px; height: 50px; border-width: 3px; border-sty=
+le: solid; border-color: rgb(0, 255, 255) rgb(51, 51, 51) rgb(51, 51, 51); =
+border-image: initial; border-radius: 50%; animation: 1s linear 0s infinite=
+ normal none running spin; }
+
+@keyframes spin {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text { margin-top: 20px; font-size: 18px; color: rgb(0, 255, 255);=
+ }
+
+@media (max-width: 768px) {
+  #gameCanvas { width: 100vw !important; height: 100vh !important; }
+  #gameUI { top: 10px; left: 10px; font-size: 14px; }
+  #controls { bottom: 10px; right: 10px; }
+  .control-btn { width: 50px; height: 50px; font-size: 16px; }
+}
+------MultipartBoundary--KdnBDxhQVXHkEzwxquU61dft2Eyw9nuasZ7IrkGbRH------
